@@ -8,7 +8,7 @@ function LivePreview() {
         borderRadius: '8px',
         padding: '16px',
         margin: '16px 0',
-        backgroundColor: '#fff'
+        backgroundColor: '#d32424'
     };
 
     const inputStyle = {
@@ -22,7 +22,7 @@ function LivePreview() {
 
     const previewStyle = {
         padding: '10px',
-        backgroundColor: '#f8f9fa',
+        backgroundColor: '#0d66bd',
         borderRadius: '4px',
         border: '1px dashed #ccc',
         minHeight: '20px'

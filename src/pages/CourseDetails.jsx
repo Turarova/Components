@@ -36,8 +36,7 @@ function CourseDetails() {
                 <div>
                     <p><strong>Course Duration:</strong> 8 weeks</p>
                     <p><strong>Instructor:</strong> Nurlan Shaidullaev</p>
-                    <p><strong>Topics Covered:</strong> Hooks, Context API, Performance Optimization</p>
-                    <p><strong>Prerequisites:</strong> Basic JavaScript and React fundamentals</p>
+                    <p><strong>Prerequisites:</strong> JavaScript and React fundamentals</p>
                 </div>
             )}
         </div>

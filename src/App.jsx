@@ -13,12 +13,11 @@ import StudentFilter from './pages/StudentFilter';
 
 const students = [
     { id: 1, name: "Nurkamila", group: "SE-101", track: "Front-end" },
-    { id: 2, name: "Aidar", group: "SE-102", track: "Back-end" },
+    { id: 2, name: "Kairat", group: "SE-102", track: "Back-end" },
     { id: 3, name: "Elima", group: "SE-103", track: "DevOps" },
     { id: 4, name: "Aigerim", group: "SE-101", track: "Front-end" },
     { id: 5, name: "Emir", group: "SE-102", track: "Back-end" },
-    { id: 6, name: "Asylbek", group: "SE-103", track: "DevOps" },
-    { id: 7, name: "Ailin", group: "SE-101", track: "Mobile" },
+    { id: 6, name: "Alim", group: "SE-103", track: "DevOps" }
 ];
 
 function App() {
@@ -41,7 +40,7 @@ function App() {
 
             <h2>Individual Student Cards</h2>
             <StudentCard name="Elima" group="SE-101" track="Front-end" />
-            <StudentCard name="Aigerim" group="SE-102" track="Back-end" />
+            <StudentCard name="Ailin" group="SE-102" track="Back-end" />
             <StudentCard name="Nurkamila" group="SE-103" track="DevOps" />
 
             <h2>Buttons with Props</h2>
